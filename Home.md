@@ -2,8 +2,4 @@
 
 ---
 
----
-
 ## Welcome to the CivitasMain-wiki!
-
-Sadly, it is still under construction...
