@@ -2,7 +2,7 @@
 
 ---
 
-Welcome to the CivitasMain-wiki!
+## Welcome to the CivitasMain Wiki!
 
 Hello, I am glad you found your way here! I will try to give a quick introduction into the idea behind the project.  
 Feel free to navigate through the pages using the sidebar.
