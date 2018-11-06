@@ -2,6 +2,8 @@
 
 ---
 
+## How to start up the software
+
 You need to start the software via a shell of your choice. Navigate to the folder containing the .jar, and then execute:
 
 java -jar CivitasMain.jar [arguments]
